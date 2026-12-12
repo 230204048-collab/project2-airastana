@@ -12,7 +12,7 @@ In 2025, 22 unscheduled Pratt & Whitney PW1100G removals grounded up to 13 aircr
 ## 2. Process and bottleneck
 `Engine removed → WAIT FOR SHOP SLOT AND REPAIR → spare available → swap at Astana technical centre → aircraft back in service`
 
-Note: This bottleneck (PW1100G engine repair turnaround and spare shortage) was identified independently from 5 public disclosures and differs from the delay-compensation example in the project brief.
+*Note: This bottleneck (PW1100G engine repair turnaround and spare shortage) was identified independently from 5 public disclosures and differs from the delay-compensation example in the project brief.*
 
 ## 3. Possible reasons
 | Reason | Status |
